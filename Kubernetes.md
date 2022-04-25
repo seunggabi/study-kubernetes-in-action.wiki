@@ -141,4 +141,6 @@ Events:
 ```bash
 kubectl create deployment kubia-deployment --image=seunggab/kubia
 kubectl expose deployment kubia-deployment --type=LoadBalancer --port 8080 --name kubia-http
+
+minikube tunnel
 ```
