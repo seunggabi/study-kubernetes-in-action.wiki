@@ -2,6 +2,7 @@
 - https://github.com/kubernetes/minikube
   - https://minikube.sigs.k8s.io/docs/start/
 - https://kubernetes.io/ko/docs/tasks/tools/included/optional-kubectl-configs-zsh/
+- https://stackoverflow.com/questions/64306744/error-when-trying-to-expose-a-docker-container-in-minikube
 
 ### depth
 ```
