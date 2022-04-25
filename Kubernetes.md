@@ -3,6 +3,20 @@
   - https://minikube.sigs.k8s.io/docs/start/
 - https://kubernetes.io/ko/docs/tasks/tools/included/optional-kubectl-configs-zsh/
 
+### depth
+```
+cluster > node > worker > pod > container
+```
+
+### alias
+- https://kubernetes.io/ko/docs/tasks/tools/included/optional-kubectl-configs-zsh/
+```bash
+source <(kubectl completion zsh)
+
+echo 'alias k=kubectl' >>~/.zshrc
+echo 'compdef __start_kubectl k' >>~/.zshrc
+```
+
 ### start
 ```bash
 brew install minikube
@@ -118,13 +132,7 @@ Events:
   Normal  NodeAllocatableEnforced  3m11s  kubelet     Updated Node Allocatable limit across pods
   Normal  NodeReady                3m11s  kubelet     Node minikube status is now: NodeReady
 ```
-
-### alias
-- https://kubernetes.io/ko/docs/tasks/tools/included/optional-kubectl-configs-zsh/
 ```bash
-source <(kubectl completion zsh)
-
-echo 'alias k=kubectl' >>~/.zshrc
-echo 'compdef __start_kubectl k' >>~/.zshrc
+ ✘ seunggab.kim@gabi-mac  ~  k run kubia --image=seunggab/kubia --port=8080
+pod/kubia created
 ```
-
