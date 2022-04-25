@@ -136,6 +136,8 @@ Events:
   Normal  NodeAllocatableEnforced  3m11s  kubelet     Updated Node Allocatable limit across pods
   Normal  NodeReady                3m11s  kubelet     Node minikube status is now: NodeReady
 ```
+
+### https://minikube.sigs.k8s.io/docs/handbook/accessing/#using-minikube-tunnel
 ```bash
 kubectl create deployment kubia-deployment --image=seunggab/kubia
 kubectl expose deployment kubia-deployment --type=LoadBalancer --port 8080 --name kubia-http
