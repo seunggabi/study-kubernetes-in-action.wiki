@@ -15,10 +15,10 @@ cluster > node > worker > pod > container
 source <(kubectl completion zsh)
 
 echo 'alias k=kubectl' >>~/.zshrc
-echo "alias kgp='k get pods'" >>~/.zshrc
+echo "alias kgp='k get pods -o wide'" >>~/.zshrc
 echo "alias kgs='k get svc'" >>~/.zshrc
 echo "alias kgr='k get rs'" >>~/.zshrc
-echo "alias kdp='k describe pod $1'" >>~/.zshrc
+echo "alias kdp='k describe pod'" >>~/.zshrc
 echo 'compdef __start_kubectl k' >>~/.zshrc
 ```
 
@@ -217,6 +217,11 @@ kubia-5f896dc5d5-vqgj9   1/1     Running             0          3m35s
 kubia-5f896dc5d5-x84fr   1/1     Running             0          6s
 ```
 
+### dashboard
+- http://127.0.0.1:52445/api/v1/namespaces/kubernetes-dashboard/services/http:kubernetes-dashboard:/proxy/#/workloads?namespace=default
+```
+minikube dashboard
+```
 
 ### ref
 - https://stackoverflow.com/questions/64306744/error-when-trying-to-expose-a-docker-container-in-minikube/71996168#71996168
