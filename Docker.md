@@ -32,4 +32,7 @@ root        22  0.0  0.1 166136  9536 ?        Rl+  05:04   0:00 ps aux
 root@7e9d3c774880:/# ps aux | grep app.js
 root         1  0.8  1.3 791000 105472 ?       Ssl  05:38   0:01 /usr/bin/qemu-x86_64 /usr/local/bin/node node app.js
 root        27  3.0  0.1 159484  8504 pts/0    Sl+  05:41   0:00 /usr/bin/qemu-x86_64 /bin/grep grep app.js
+
+➜  ~ ps aux | grep app.js
+seunggab.kim     69074   0.0  0.0 408628368   1616 s003  S+    2:42PM   0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn --exclude-dir=.idea --exclude-dir=.tox app.js
 ```
