@@ -14,6 +14,9 @@ cluster > node > worker > pod > container
 source <(kubectl completion zsh)
 
 echo 'alias k=kubectl' >>~/.zshrc
+echo "alias kgp='k get pods'" >>~/.zshrc
+echo "alias kgs='k get svc'" >>~/.zshrc
+echo "alias kdp='k describe pod $1'" >>~/.zshrc
 echo 'compdef __start_kubectl k' >>~/.zshrc
 ```
 
@@ -133,6 +136,6 @@ Events:
   Normal  NodeReady                3m11s  kubelet     Node minikube status is now: NodeReady
 ```
 ```bash
- ✘ seunggab.kim@gabi-mac  ~  k run kubia --image=seunggab/kubia --port=8080
-pod/kubia created
+kubectl create deployment kubia-deployment --image=seunggab/kubia
+kubectl expose deployment kubia-deployment --type=LoadBalancer --port 8080 --name kubia-http
 ```
